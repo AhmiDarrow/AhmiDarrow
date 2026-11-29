@@ -19,6 +19,8 @@
 
 **[RemedyAI](https://github.com/AhmiDarrow/RemedyAI)**: a desktop partner that finishes the goal you set, with your own model and a local home. It runs on Windows, Linux and macOS, with a CLI and a signed catalog of [skills](https://github.com/AhmiDarrow/remedy-skills).
 
+**[FreeSpeak](https://github.com/AhmiDarrow/FreeSpeak)** is self-hosted voice, chat, and screen sharing for friends, teams, and gaming groups. Invite people without accounts and customize your hub with 13 themes, RemedyLua widgets, and permission-scoped bots.
+
 **[ClaimIDX](https://github.com/claimidx/claimidx)**: a public, signed index of failures AI agents have already solved, so the next agent doesn't repeat them.
 
 **[RemedyUI](https://github.com/AhmiDarrow/RemedyUI)**: a fast, stable, secure UI engine for Rust. One codebase runs on Windows, macOS, Linux, Android and the web, with accessibility, theming and sandboxed scripting built in. It powers the Remedy apps. [![crates.io](https://img.shields.io/crates/v/remedy-ui.svg)](https://crates.io/crates/remedy-ui)
