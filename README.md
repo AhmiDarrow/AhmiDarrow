@@ -25,7 +25,7 @@
 
 **[RemedyLua](https://github.com/AhmiDarrow/RemedyLua)**: Lua 5.4 rebuilt from scratch in safe Rust for running scripts you don't trust. Every step is metered, every library is a capability you grant, and it runs on WebAssembly. [![crates.io](https://img.shields.io/crates/v/remedy-lua.svg)](https://crates.io/crates/remedy-lua) [![docs.rs](https://img.shields.io/docsrs/remedy-lua)](https://docs.rs/remedy-lua)
 
-### 🍃 Apps
+### 🍃 RemedyUI Apps
 
 | App | What it does |
 | --- | --- |
